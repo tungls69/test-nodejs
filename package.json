@@ -1,0 +1,14 @@
+{
+  "name": "test-nodejs",
+  "version": "1.0.0",
+  "main": "index.js",
+  "repository": "https://github.com/tungls69/test-nodejs.git",
+  "author": "LeSonTung <lesontung.work@gmail.com>",
+  "license": "MIT",
+  "scripts": {
+    "dev": "nodemon server.js"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.10"
+  }
+}
